@@ -1,0 +1,49 @@
+/* Ban list sidebar */
+.ban-list {
+  background: #13162a;
+  border: 1px solid #1e2240;
+  border-radius: 16px;
+  padding: 1rem;
+  height: fit-content;
+  position: sticky;
+  top: 1.5rem;
+}
+
+.ban-list-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #f87171;
+  margin-bottom: 0.75rem;
+  text-align: center;
+}
+
+.ban-empty {
+  font-size: 0.8rem;
+  color: #6b7280;
+  text-align: center;
+}
+
+/* List */
+.ban-items {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+/* Individual ban chip */
+.ban-chip {
+  width: 100%;
+  text-align: left;
+  padding: 0.4rem 0.65rem;
+  border-radius: 8px;
+  background: #3b0a0a;
+  border: 1px solid #ef4444;
+  color: #fca5a5;
+  font-size: 0.8rem;
+  font-weight: 500;
+  transition: background 0.15s;
+}
+
+.ban-chip:hover {
+  background: #4c0e0e;
+}

@@ -1,0 +1,86 @@
+/* Card container */
+.current-card {
+  width: 100%;
+  max-width: 480px;
+  background: #13162a;
+  border: 1px solid #1e2240;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+/* Empty state */
+.empty-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 260px;
+  padding: 2rem;
+}
+
+.empty-message {
+  font-size: 1rem;
+  color: #6b7280;
+  text-align: center;
+}
+
+/* Cat image */
+.cat-image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  background: #0b0c1a;
+}
+
+/* Attribute chips row */
+.attributes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  padding: 1rem;
+  justify-content: center;
+}
+
+/* Individual chip */
+.attribute-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.45rem 0.9rem;
+  border-radius: 8px;
+  background: #1e2240;
+  border: 1px solid #2d3360;
+  color: #c7d2fe;
+  font-size: 0.8rem;
+  transition: background 0.15s, border-color 0.15s, transform 0.1s;
+  gap: 2px;
+}
+
+.attribute-chip:hover {
+  background: #252a50;
+  border-color: #7c3aed;
+  transform: translateY(-1px);
+}
+
+.attribute-chip.banned {
+  background: #3b0a0a;
+  border-color: #ef4444;
+  color: #fca5a5;
+}
+
+.attribute-chip.banned:hover {
+  background: #4c0e0e;
+}
+
+.attr-label {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.6;
+}
+
+.attr-value {
+  font-weight: 600;
+  font-size: 0.85rem;
+}
