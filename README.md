@@ -4,7 +4,7 @@ Discover random cat breeds from around the world. Click attributes to ban them f
 
 ## Demo
 
-> _Add a GIF walkthrough here before submission_
+![App screenshot](public/screenshot.png)
 
 ## Features Implemented
 
